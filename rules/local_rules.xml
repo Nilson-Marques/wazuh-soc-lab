@@ -1,0 +1,11 @@
+<group name="sysmon,windows,attack,">
+  <rule id="100100" level="12">
+    <if_sid>61603</if_sid>
+    <field name="win.eventdata.image">mshta.exe</field>
+    <field name="win.eventdata.commandLine" type="pcre2">(?i)(javascript:|vbscript:|http|\.sct|\.hta)</field>
+    <description>Mshta executing script content (T1218.005)</description>
+    <mitre>
+      <id>T1218.005</id>
+    </mitre>
+  </rule>
+</group>

@@ -1,0 +1,26 @@
+{
+  "timestamp": "2026-12-11T17:45:20.782+0000",
+  "agent": "[redacted]",
+  "rule": {
+    "level": 12,
+    "description": "Mshta executing script content (T1218.005)",
+    "id": "100100",
+    "mitre": {
+      "id": [
+        "T1218.005"
+      ],
+      "tactic": [
+        "Defense Evasion"
+      ],
+      "technique": [
+        "Mshta"
+      ]
+    },
+    "firedtimes": 1,
+    "groups": [
+      "sysmon",
+      "windows",
+      "attack"
+    ]
+  }
+}
